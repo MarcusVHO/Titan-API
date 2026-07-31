@@ -32,7 +32,7 @@ O **Titan API** automatiza a ingestão de ordens de produção em PDF, executa p
 | **Parsing de PDF / SAP** | `pdfplumber` + `re` | Mecanismo customizado para extração de dados tabulares e padrões de Ordens de Produção SAP via expressões regulares. |
 | **Segurança & Auth** | `JWT` + `Passlib` + `Argon2` / `Bcrypt` | Autenticação stateless segura via Bearer Tokens e encriptação forte de senhas. |
 | **Containerização** | `Docker` & `Docker Compose` | Ambientes reprodutíveis, isolamento de microsserviços e pronto para deploy em produção/VPS. |
-| **Observabilidade** | `Sentry SDK` | Monitoramento contínuo, captura de exceções em tempo real e rastreabilidade de erros. |
+
 
 ---
 
@@ -66,8 +66,8 @@ app/
 ## 🔌 Principais Endpoints da API
 
 A documentação interativa completa é gerada automaticamente pelo FastAPI:
-- 📖 **Swagger UI**: `http://localhost:25566/docs`
-- 📘 **ReDoc**: `http://localhost:25566/redoc`
+- 📖 **Swagger UI**
+
 
 ### 🔑 Autenticação & Usuários
 | Método | Endpoint | Descrição | Permissão |
